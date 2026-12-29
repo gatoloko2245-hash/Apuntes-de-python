@@ -1,0 +1,19 @@
+def personas():
+    while True:
+        nombres = input("Coloca tu nombre" )
+        if "r" in nombres.lower():
+            print ("Eres ramon")
+        else:
+            print ("No eres ramons")
+personas()
+
+def personas():
+    while True:
+        nombre = input("Coloca tu nombre: ")
+        # Verificamos si 'r' o 'R' está dentro del texto ingresado
+        if 'r' in nombre.lower():
+            print("Eres ramon")
+        else:
+            print("No eres ramons")
+
+personas()
